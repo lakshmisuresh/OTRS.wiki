@@ -7,4 +7,4 @@
 1. Switch to the Start screen and type cmd
 1. Now press CTRL+SHIFT+ENTER to launch the process with administrative privileges
 1. Change the working directory to System32 by typing in - **cd c:\windows\system32\sysprep**
-1. Type** sysprep.exe /oobe /generalize /shutdown /mode:vm** and press Enter.
+1. Type ** sysprep.exe /oobe /generalize /shutdown /mode:vm** and press Enter.
